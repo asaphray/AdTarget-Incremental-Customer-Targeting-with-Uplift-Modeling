@@ -1,0 +1,40 @@
+# Core data science
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+lightgbm
+xgboost
+
+# Uplift / causal modeling
+causalml
+
+# Explainability
+shap
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Data processing
+pyarrow
+polars
+duckdb
+
+# Dashboard
+streamlit
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+python-dotenv
+joblib
+tqdm
+
+# Testing
+pytest
